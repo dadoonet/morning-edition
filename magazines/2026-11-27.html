@@ -164,6 +164,30 @@ footer p{margin:1.4rem auto 0;font-size:1.1rem}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 .lang{position:fixed;top:14px;right:14px;z-index:50;background:#ffc857;color:#14110f;font-weight:900;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:.55rem 1rem;border-radius:999px;border:3px solid #14110f}
 .lang:hover{background:#fff}
+/* MOBILE SAFETY: never let a flex child outgrow the viewport */
+.spread>*,.s2 .wrap,.s5 .page,.s6 .grid>*{min-width:0;max-width:100%}
+.s2 .wrap{width:100%}
+h2,.dek,p,li,.foryou,.btn,.cover h1{overflow-wrap:break-word}
+.foryou{display:flex;width:fit-content;max-width:100%}
+.foryou b{white-space:normal;flex:none}
+@media(max-width:700px){
+  .spread{padding:28px 20px}
+  .cover{padding-top:72px}
+  .s1 h2,.s2 h2,.s3 h2,.s4 h2,.s7 h2,.s9 h2,.s10 h2{max-width:100%}
+  .s2 h2{padding-top:3.4rem}
+  .s2 .stamp{right:0;font-size:1.1rem}
+  .s6 .specimen{font-size:2.4rem;transform:none;box-shadow:8px 8px 0 #0c5b3a}
+  .cover h1{font-size:clamp(3.6rem,19vw,6rem)}
+  .s9 .cells{grid-template-columns:repeat(12,1fr)}
+  .foryou{flex-direction:column;gap:.6rem;width:100%}
+  .spread .num[aria-hidden]{opacity:.16!important;z-index:0}
+  .spread>*:not(.num),.s2 .wrap>*{position:relative;z-index:1}
+  .s2 .stamp{position:relative!important;display:inline-block;top:0;margin-bottom:1rem;transform:rotate(-3deg)}
+  .s2 h2{padding-top:0}
+  .s4 .cves div{flex-direction:column;gap:.2rem}
+  .s2 .wrap{margin-left:0}
+  .btn{padding:.7rem 1rem}
+}
 </style>
 <link rel="alternate" hreflang="en" href="2026-11-27-en.html">
 </head>

@@ -32,3 +32,9 @@ Owner: DJ Elky (Java developer, DJ). Timezone Europe/Paris. Runs daily at 07:00.
 ## URL
 FR (default): https://david.pilato.fr/morning-edition/magazines/YYYY-MM-DD.html  (dadoonet.github.io redirects there: custom domain)
 EN: same URL with `-en` before `.html`.
+
+## Mobile (check at 393px wide)
+- Every file must include the "MOBILE SAFETY" CSS block from the newest magazine (flex children `min-width:0`, `.foryou` as a
+  column on phones, big numerals faded behind content, `.cover` top padding for the language pill).
+- Check with headless Chrome at width 393: `document.documentElement.scrollWidth` must equal 393 and no non-absolute element's
+  right edge may exceed the viewport. Only then push.
